@@ -1,0 +1,6 @@
+{
+  "name": "Daly Smart BMS",
+  "description": "Professional Battery Management System companion inspired by Daly BMS for real-time cell voltages, active balancing, charge/discharge MOS control, alarms, and pack telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
